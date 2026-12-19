@@ -1,0 +1,19 @@
+{
+  "name": "notenest-server",
+  "version": "1.0.0",
+  "description": "Express REST API and SSE live-sync server for NoteNest",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "test": "node --test notes.test.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

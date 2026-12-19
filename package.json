@@ -1,0 +1,29 @@
+{
+  "name": "notenest",
+  "version": "1.0.0",
+  "description": "NoteNest — Live-syncing Markdown note-taking app built with Express, React, and SSE (AI-Assisted Software Development Lab · Program 08)",
+  "private": true,
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "dev": "node scripts/dev.js",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server start",
+    "test": "npm --prefix server test",
+    "check": "npm run test && npm run build"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "notes",
+    "markdown",
+    "express",
+    "react",
+    "sse",
+    "live-sync",
+    "notenest"
+  ],
+  "license": "MIT"
+}
