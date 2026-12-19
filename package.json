@@ -4,7 +4,7 @@
   "description": "NoteNest — Live-syncing Markdown note-taking app built with Express, React, and SSE (AI-Assisted Software Development Lab · Program 08)",
   "private": true,
   "scripts": {
-    "install:all": "npm --prefix server install && npm --prefix client install",
+    "install:all": "npm --prefix server install && npm --prefix client install --include=dev",
     "dev": "node scripts/dev.js",
     "dev:server": "npm --prefix server run dev",
     "dev:client": "npm --prefix client run dev",
